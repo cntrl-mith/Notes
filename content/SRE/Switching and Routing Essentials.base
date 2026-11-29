@@ -3,7 +3,7 @@ views:
     name: View
     filters:
       and:
-        - file.hasTag("SRE")
+        - file.hasTag("networking")
     order:
       - file.name
       - aliases

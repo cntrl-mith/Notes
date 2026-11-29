@@ -1,7 +1,12 @@
 ---
 aliases:
-  - Java
+- Java
+draft: false
+tags:
+- Java
+- Courses
 ---
+
 ![[Object-Oriented Development with Java.base]]
 **Lecturer Name:** Annapriya Selvam
 **Email:** annapriya.s@apu.edu.my

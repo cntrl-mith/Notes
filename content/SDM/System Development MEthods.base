@@ -3,4 +3,4 @@ views:
     name: View
     filters:
       and:
-        - file.hasTag("SDM")
+        - file.hasTag("System_Design")

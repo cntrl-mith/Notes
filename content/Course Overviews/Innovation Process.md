@@ -4,6 +4,9 @@ tags:
 aliases:
   - INVP
 ---
+![[Innovation Process.base]]
+
+
 **Assessment:**
 - Quiz 70% (Week 9)
 - Individual Reflective Journal 20%
