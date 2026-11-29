@@ -23,3 +23,4 @@ tags:
 	  The original shell in Unix systems. Simpler than bash but lacking in features.
 	- **Powershell** 
 	  dogshit microsoft shell for Windows
+- To *login* to a shell, you must run it on a **terminal** first.

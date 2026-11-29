@@ -79,7 +79,7 @@ This should include customers':
 
 This helps in creating a ==shared understanding== of the customer and guides the company to take business decisions in line with customers interests.
 
-Companies usually make **10** customer personas.
+Companies usually make **10** customer personas, the reason for which is explained in [[C4 Market Access 1#Validate the Assumptions]]
 
 >[!Example]+ Customer Persona Example 
 >![[Customer Persona 1.png|400]]

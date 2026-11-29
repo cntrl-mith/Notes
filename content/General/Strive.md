@@ -7,10 +7,13 @@ tags:
 ---
 - [x] sort out bases
 - [x] OODJ basic java syntax
-- [ ] INVP C1, C2 check
-- [ ] Market Access 1
+- [x] INVP C4
 - [ ] Re-download Rocky
 - [ ] Finish Lab 2
+- [ ] INVP C1 check
+- [ ] INVP C2 check
 - [ ] look at FIS sample
 - [ ] start work on progression form
 - [ ] CTF platforms signup
+## Dust
+- [ ] Open Source: Permissive
