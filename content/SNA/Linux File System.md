@@ -11,36 +11,60 @@ tags:
 ## Linux File System
 ![[Linux File System.png|600]]
 
-| Directory | Description                                                                                                                                                  |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `/`       | root directory                                                                                                                                               |
-| `/bin`    | fundamental binary files                                                                                                                                     |
-| `/sbin`   | similar to `/bin` but related to system bootup & repair                                                                                                      |
-| `/etc`    | system-wide configuration files, go-to place for system admisn                                                                                               |
-| `/home`   | personal space for users                                                                                                                                     |
-| `/var`    | variable data, such as databases, logs, emails, print queues                                                                                                 |
-| `/usr`    | user-related programs, libraries and files                                                                                                                   |
-| `/lib`    | shared library files supporting the binaries in `/bin` and `/sbin`                                                                                           |
-| `/opt`    | optional or add-on software packages                                                                                                                         |
-| `/tmp`    | temporary files, cleared on system reboot                                                                                                                    |
-| `/boot`   | files necessary for booting the system                                                                                                                       |
-| `/dev`    | device files for all hardware devices on the system                                                                                                          |
-| `/proc`   | doesn't contain files, has system & process information                                                                                                      |
-| `/root`   | home directory for root user, not to be confused with `/` or `/home`                                                                                         |
-| `/run`    | temporary files related to running processes, created at an early stage of the boot process                                                                  |
-| `/srv`    | has data for services provided by the sytem                                                                                                                  |
-| `/sys`    | similar to `/proc`, virtual file system providing a unified interface through which the kernel provides info about devices, drivers and some kernel features |
-| `/mnt`    | generic mount point for filesystems or devices                                                                                                               |
-| `/media`  | generally used by the system as a mount for removable media like CDs, digital cameras, or other media devices                                                |
+| Directory | Description                                                                                                                                                                                                                                            |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `/`       | Root directory, of which every other directory is a subdirectory o                                                                                                                                                                                     |
+| `/bin`    | Essential binary fil                                                                                                                                                                                                                                   |
+| `/sbin`   | System binary files but related to system bootup & rep                                                                                                                                                                                                 |
+| `/etc`    | System-wide configuration files, go-to place for system ad                                                                                                                                                                                             |
+| `/home`   | Home directory for regular users to store their data and config                                                                                                                                                                                        |
+| `/root`   | home directory for root user, not to be confused with `/` or `                                                                                                                                                                                         |
+| `/var`    | System-specific variable data that should persist between boots, such as databases, cache directories, logs, emails, printer-spooled documents.                                                                                                        |
+| `/usr`    | Installed software, shared libraries, including files and read-only data. Significant subdirectories include:<br>`/usr/bin` for regular user commands.<br>`/usr/sbin` System administration commands.<br>`/usr/local` for locally customised software. |
+| `/lib`    | shared library files supporting the binaries in `/bin` a                                                                                                                                                                                               |
+| `/opt`    | optional or add-on softwa                                                                                                                                                                                                                              |
+| `/tmp`    | Temporary files, files untouched for > 10 days are automatically deleted.<br><br>`/var/tmp` is also a temporary directory, in which files untouched for **30 days** are automatica                                                                     |
+| `/boot`   | files necessary for starting the b                                                                                                                                                                                                                     |
+| `/dev`    | Device files for system to ac                                                                                                                                                                                                                          |
+| `/proc`   | doesn't contain files, has system & proc                                                                                                                                                                                                               |
+| `/run`    | Temporary files of runtime data for processes that started since the last boot, including Process ID files and lock files.<br><br>Directory contents are **recreaated** on reboot.                                                                     |
+| `/srv`    | has data for services prov                                                                                                                                                                                                                             |
+| `/sys`    | similar to `/proc`, virtual file system providing a unified interface through which the kernel provides info about devices, drivers and so                                                                                                             |
+| `/mnt`    | generic mount point for fil                                                                                                                                                                                                                            |
+| `/media`  | generally used by the system as a mount for removable media like CDs, digital cameras, or                                                                                                                                                              |
 ### Useful Terminology
 These terminologies help describe file contents:
 - *static*: content remains unchanged until explicitly edited or reconfigured
 - *Dynamic/Variable*: content might be modified or appended by active processes
 - *Persistent*: content remains after reboot, such as configuration settings.
 - *Runtime*: content from a process or from the system is deleted on reboot.
+## File Paths
+- **path** specifies a file's location within the file system.
+- Includes all the subdirectories traversed to reach the file, delimited by a forward slash `/`.
+
+>[!Warning] Spaces in File Name
+>While file names in Linux can contain spaces, we use space in commands to distinguish options, so files with spaces need to be surrounded by double quotes `" "`. 
+>
+>It's recommended to not use spaces in file names altogether.
+### Absolute Path
+- Specifies the *exact* location of the file.
+- Begins at the root `/` and includes every subdirectory.
+- *ex:* `/var/log/messages`
+- Long to type.
+### Relative Path
+- Specifies only the *necessary* path to reach the location from the working directory.
+- Any path that doesn't begin with `/` is relative.
+- Shorter to type.
+## Hidden Files
+- Files that are normally not shown.
+- All files whose names begin with a `.` are hidden files. 
+- They aren't hidden for security; just to avoid clutter.
+- Many commands process hidden files only with specific options to avoid accidentally copying a user's configurations.
+## File System Commands
+Refer to [[Linux Commands#File System Commands]].
 ## File System Ownership and Permissions
 - all files have a **individual** and **group** ownership
-- 3 access permissions: *read* (r), *write* (w) and *execute* (x)
+- 3 access permissions: *read* (r), *write* (w), and *execute* (x)
 - *each* of the 3 permissions are assigned to 3 defined **categories of users**: 
 	1. **owner**: owner of the file or application
 	2. **group**: group that owns the file or application
@@ -51,7 +75,9 @@ These terminologies help describe file contents:
 
 > [!Example]+ `ls -l` Example
 > User Ali creates an executable file named **test**, output of `ls -l` would be:
-> `rwx rwx r-x 1 Ali student 0 Sep 26 12:25 test`
+> ```
+> rwx rwx r-x 1 Ali student 0 Sep 26 12:25 test
+> ```
 > 
 > The first set represents **owner** access (so the owner can read, write and execute test).
 > The second is **group** access, and the last is all **other** users (aka world). (so other users can't write to test).

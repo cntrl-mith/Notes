@@ -7,19 +7,62 @@ tags:
   - Linux
   - Linux_Commands
 ---
-## The Linux Commands
+## File System Commands
+| Commands                | Description                                        |
+| ----------------------- | -------------------------------------------------- |
+| `cd {directory}`        | Change directory.                                  |
+| `pwd`                   | Prints the absolute path of the working directory. |
+| `ls`                    | Lists directory contents.                          |
+| `mkdir {new directory}` | Create directories.                                |
+| `mv {directory/file}`   | move or rename files                               |
+| `cp`                    | copying files                                      |
+| `rm`                    | remove files                                       |
+| `touch {file}`          | create new file                                    |
+| `in`                    | create shortcuts to other files                    |
+### Change Directory
+`cd {directory}` changes the current working directory.
+No arguments defaults to the **home directory**. Prompt displays the tilde `~` when current directory is the home directory.
+
+The arguments can be [[Linux File System#Absolute Path|absolute path]] or [[Linux File System#Relative Path|relative path]]. 
+
+`cd -` or changes to the *previous* directory; the directory you were just at. This doesn't stack, so repeatedly typing `cd -` just switches you between two directories.
+
+`cd ..` moves up one level to the parent directory.
+`cd ../..` moves up *two* levels, `cd ../../..` moves up *three* levels, so on and so forth until it reaches the **root** where it has no effect.
+
+Use `./` or just `.` as shorthand for the **current** directory.
+`cd ./fred` changes to the directory fred inside the current directory.
+### List
+`ls` lists the contents of a specified directory, the working directory if none is given.
+
+`ls -R` means **recursive**, including the contents of subdirectories.
+
+`ls -a` displays **all files**, including hidden ones.
+
+`ls -l` displays files in a **long list format**, displaying:
+- file permissions
+- number of hard links
+- owner
+- size
+- last modified time
+- file
+``` 
+rwx rwx r-x 1 Ali student 0 Sep 26 12:25 test
+```
+`ls -la` combines to display all files in long list format.
+```
+```
+At the top of the listing are two **special directories**:
+- `.` referring to the *current* directory
+- `..` referring to the *parent* directory
+These exist in every directory.
+### Touch
+`Touch` **updates the timestamp** of a file to the current date and time without otherwise modifying it.
+**Creates** an empty file if it doesn't exist.
+## Others
 
 | Commands                      |         Description                                                         |
 | ----------------------------- | ---------------------------------------------------------------- |
-| `ls`                          | lists directories                                                |
-| `pwd`                         | print working directory                                          |
-| `cd`                          | navigate through directories                                     |
-| `mkdir`                       | create directories                                               |
-| `mv`                          | move or rename files                                             |
-| `cp`                          | copying files                                                    |
-| `rm`                          | remove files                                                     |
-| `touch`                       | create new file                                                  |
-| `in`                          | create shortcuts to other files                                  |
 | `clear`                       | clear the terminal                                               |
 | `cat`                         | display the file contents                                        |
 | `echo`                        | print the command argument                                       |
@@ -61,7 +104,7 @@ tags:
 | `top`                         | view active processes and their system usage                     |
 | `useradd` and `usermod`       | add a new user or change existing user data                      |
 | `passwd`                      | create or update passwords for existing users                    |
-### Permission Level
+## Permission Level
 
 | Command/Term | Description       | Purpose                                                                          | Authentication Method                                                 | User Role                                            |
 | ------------ | ----------------- | -------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------- |
