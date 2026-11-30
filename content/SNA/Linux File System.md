@@ -32,6 +32,12 @@ tags:
 | `/sys`    | similar to `/proc`, virtual file system providing a unified interface through which the kernel provides info about devices, drivers and some kernel features |
 | `/mnt`    | generic mount point for filesystems or devices                                                                                                               |
 | `/media`  | generally used by the system as a mount for removable media like CDs, digital cameras, or other media devices                                                |
+### Useful Terminology
+These terminologies help describe file contents:
+- *static*: content remains unchanged until explicitly edited or reconfigured
+- *Dynamic/Variable*: content might be modified or appended by active processes
+- *Persistent*: content remains after reboot, such as configuration settings.
+- *Runtime*: content from a process or from the system is deleted on reboot.
 ## File System Ownership and Permissions
 - all files have a **individual** and **group** ownership
 - 3 access permissions: *read* (r), *write* (w) and *execute* (x)
