@@ -60,6 +60,12 @@ These terminologies help describe file contents:
 - All files whose names begin with a `.` are hidden files. 
 - They aren't hidden for security; just to avoid clutter.
 - Many commands process hidden files only with specific options to avoid accidentally copying a user's configurations.
+## . and .. Directories
+==Every== single directory contains two **special directories**:
+- `.` referring to the *current* directory
+- `..` referring to the *parent* directory
+
+They're hidden by default, and are often used for [[Linux Commands]].
 ## File System Commands
 Refer to [[Linux Commands#File System Commands]].
 ## File System Ownership and Permissions

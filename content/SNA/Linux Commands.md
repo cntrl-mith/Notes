@@ -13,9 +13,9 @@ tags:
 | `cd {directory}`        | Change directory.                                  |
 | `pwd`                   | Prints the absolute path of the working directory. |
 | `ls`                    | Lists directory contents.                          |
-| `mkdir {new directory}` | Create directories.                                |
+| `mkdir {new directory}` | Creates directories.                                |
 | `mv {directory/file}`   | move or rename files                               |
-| `cp`                    | copying files                                      |
+| `cp {target} {copy}`                    | copying files                                      |
 | `rm`                    | remove files                                       |
 | `touch {file}`          | create new file                                    |
 | `in`                    | create shortcuts to other files                    |
@@ -52,13 +52,35 @@ rwx rwx r-x 1 Ali student 0 Sep 26 12:25 test
 `ls -la` combines to display all files in long list format.
 ```
 ```
-At the top of the listing are two **special directories**:
-- `.` referring to the *current* directory
-- `..` referring to the *parent* directory
-These exist in every directory.
+Remember that the top two listing are the [[Linux File System#. and .. Directories|special directories]].
 ### Touch
-`Touch` **updates the timestamp** of a file to the current date and time without otherwise modifying it.
+`touch` **updates the timestamp** of a file to the current date and time without otherwise modifying it.
 **Creates** an empty file if it doesn't exist.
+### Make Directories
+`mkdir` creates directories, created multiple directories by delimitng with spaces.
+```
+mkdir directory1 directory2 directory3
+```
+`mkdir -p` (*parent*) creates the parent directory for the directories you create. In the example below, `-p` allows us to create the parent directory Thesis for three folders.
+``` 
+mkdir -p Thesis/Chapter1 Thesis/Chaper2 Thesis/Chapter3
+ls Thesis
+Chapter1 Chapter2 Chapter3
+```
+>[!Warning] Dangers of -p
+>Spelling mistakes with -p can create unintended directories without error messages.
+>
+>Imagine that we're trying to create a subdirectory in Videos called Watched, but accidentally omitted the s.
+>``` 
+>mkdir Video/Watched
+>```
+>The command fails to execute because the directory Video doesn't exist, but if we'd used -p, then the command would've executed with no error message.
+
+### Copying Files and Directories
+`cp` is used to copy files in the current directory. It doesn't copy directories by default.
+
+To copy files to a *specific* directory, the 2nd argument should be the target directory; the copied files retain their original names. If a file with the same name already exists, it is **overwritten**.
+
 ## Others
 
 | Commands                      |         Description                                                         |
