@@ -1,8 +1,10 @@
 ---
+aliases:
+- 
+draft: true
 tags:
-  - CTF
+- CTF
 ---
-
 |                                     | picoctf | overthewire | hackthebox |
 | ----------------------------------- | ------- | ----------- | ---------- |
 | Features                            |         |             |            |

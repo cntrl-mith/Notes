@@ -1,8 +1,13 @@
 views:
   - type: table
-    name: View
+    name: Drafts
     filters:
       and:
         - draft == true
         - '!file.tags.containsAny("#general")'
         - '!file.path.contains("templates")'
+  - type: table
+    name: Potholes
+    filters:
+      and:
+        - file.hasTag("pothole")

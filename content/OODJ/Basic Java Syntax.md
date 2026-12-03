@@ -201,7 +201,44 @@ Note that `next()` also returns string, but up to a whitespace.
 >This means that using `nextLine()` after `nextInt()` wouldn't work as it simply accepts `\n` as the input and returns that.
 >
 >To work around it, we must put a throwaway `nextLine()` in the middle to eat up the `\n` so our actual `nextLine()` can function as intended.
-
-
-
-
+## Classes
+``` JAVA
+class Student {
+	//attributes
+	private String name;
+	private String age;
+	
+	//methods
+	public void registerCourse() {
+		System.out.println("Course registered.");
+	}
+}
+```
+### Constructor
+``` JAVA
+public student(String name, int age) {  
+    this.name = name;  
+    this.age = age;  
+}
+```
+### Getter and Setter
+``` JAVA
+private string name;
+//getter setter  
+public String getName () {  
+    return name;  
+}  
+  
+public void setName (String name) {  
+    this.name = name;  
+}
+```
+### Print Object
+Changes it what the object prints as so it's not gibberish.
+`@Override` tells the compiler we're overriding an inherent method with our own, otherwise it might throw an exception.
+``` JAVA
+@Override  
+public String toString() {  
+    return "name: " + name + "\nage:" + age;  
+}
+```

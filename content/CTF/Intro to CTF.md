@@ -1,6 +1,9 @@
 ---
+aliases:
+- 
+draft: false
 tags:
-  - CTF
+- CTF
 ---
 ## Overview
 ### Gamification

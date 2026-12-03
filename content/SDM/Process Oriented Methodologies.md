@@ -57,6 +57,15 @@ Notice how there's no **Planning** and **Maintenance** phase.
 	- Imagine your Java assignment is basically the same as your Python project, then reuse the report or templates from back then.
 9. More manpower.
 ### Pros and Cons
+**Advantages:**
+- System developed more quickly with significant cost savings.
+- Cut development time and expense by involving users in every phase of development.
+- Because it's a continuous process, RAD allows the dev team to make changes quickly as the design evolves.
+
+**Disadvantages:**
+- Stresses the mechanics of the system itself and does not emphasise the company's strategic business needs.
+- The risk is that while the system works well in the short-term, corporate and long-term objectives aren't met.
+- Accelereated time cycles allows less room to develop quality, consistency and design standards.
 ## Rational Unified Process (RUP)
 Lect's not gonna over this since it's obsolete.
 

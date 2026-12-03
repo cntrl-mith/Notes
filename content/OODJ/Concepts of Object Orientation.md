@@ -133,6 +133,21 @@ public class StudentMain {
 }
 ```
 ### Getter Setter Methods
+``` JAVA
+class Student  {
+//private attribute
+	private string name;
+	
+	//getter
+	public String getName () {  
+	    return name;  
+	}  
+	//setter
+	public void setName (String name) {  
+	    this.name = name;  
+	}
+}
+```
 ## Packages
 - **def:** General purpose mechanism for organizing elements into groups.
 - A model element that can contain other model elements, including other packages and [[#Class|classes]].

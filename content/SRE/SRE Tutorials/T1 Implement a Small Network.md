@@ -1,6 +1,10 @@
 ---
+aliases:
+- 
+draft: true
 tags:
-  - Networking
+- networking
+- tutorial
 ---
 Essentially a small revision of Intro to Networking.
 ## Part 1: Create Network Topology
