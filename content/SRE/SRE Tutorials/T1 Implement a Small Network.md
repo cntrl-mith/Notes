@@ -1,7 +1,7 @@
 ---
 aliases:
 - 
-draft: true
+draft: false
 tags:
 - networking
 - tutorial
