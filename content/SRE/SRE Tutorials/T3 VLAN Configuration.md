@@ -6,7 +6,7 @@ tags:
   - networking
   - tutorial
 ---
-Similar to how we can split a hardware disk into separate logical disks, VLAN helps to partition networks into logical groups. Note that we configure VLAN on **switches**.
+Similar to how we can split a hardware disk into separate logical disks, [[VLAN]] helps to partition networks into logical groups. Note that we configure VLAN on **switches**.
 ## Ping Testing
 Try to ping:
 - PC1 to PC4
@@ -76,7 +76,7 @@ sw mo acc
 sw acc vlan 30
 ```
 Then click on `S3` and do it again.
-
+## Data and Voice VLAN
 Now, since S3's FastEthernet 0/11 connects to the phone, it must support *user* traffic to PC4 using **VLAN 10** and *voice* traffic to the IP phone using **VLAN 150**.
 
 ``` 
@@ -88,7 +88,7 @@ switchport voice vlan 150
 - `qos` stands for quality of service
 - `cos` stands for class of service
 
-We're basically saying to enable quality of service and trust the class of service values assigned by the IP phone.
+So, `mls qos trust cos` basically says to enable quality of service and trust the class of service values assigned by the IP phone.
 ## Verify Connection Loss Then Reconnect
 Try to ping PC1 to PC4. It doesn't work.
 

@@ -37,3 +37,14 @@ aliases:
 
 >[!Note]
 >We will use some other softwares as we go through different challenges.
+
+### Assignment
+As needed, split up the group for the actual ctf, then discuss *after* the ctf and decide on one challenge. Don't share flags that's against the rules; conduct the CTF separately.
+
+The group that did the ctf should educate the other group about the challenge and how to solve, since the physical presentation still needs to be presented by everyone.
+
+The challenge should not only be at least **medium** difficulty, but also involve at least **5 steps** (that are actual steps instead of like, step 1 turning on your pc).
+
+Ideally, start joining CTFs starting now, there's no guarantee that you'll be able to crack a hard challenge on the very first CTF you join.
+
+The 3 group selfies don't have to be *during* the CTF.

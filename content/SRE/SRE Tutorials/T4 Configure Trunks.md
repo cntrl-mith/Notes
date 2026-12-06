@@ -22,7 +22,7 @@ config t
 interface range gi 0/1-2
 switchport mode trunk
 ```
-**Dynamic Trunking Protocol (DTP)** means that trunking one side will also trunk the other side. While convenient, a bad actor can use it to scan all the VLANs. 
+[[VLAN#Dynamic Trunking Protocol|DTP (Dynamic Trunking Protocol)]] means that trunking one side will also trunk the other side. While convenient, a bad actor can use it to scan all the VLANs. 
 
 For us, it means that DTP will automatically do trunking with S1 on S2 and S3. Now, execute:
 ```
