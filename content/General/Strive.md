@@ -8,30 +8,25 @@ tags:
 ## Mnemosyne
 - [ ] 
 ## Strive
-- [x] download HTML
-- [x] SSH v1 vs v2
-- [x] VLAN
-- [x] methods & domains 补充 (add exercises)
-- [ ] Burpsuite basics video
-- [ ] Starquest Sign Up
-- [ ] Discord announcement
-- [ ] update Santtosh profile
-- [ ] update Fong profile
-- [ ] update Mak profile
-- [ ] Review FIS sample
-- [ ] start progression form
+- [x] FIS discussions
+- [x] progression form
+- [ ] Frame Check Sequence (FCS)
 - [ ] Anki
-- [ ] Frame Check Sequence
-- [ ] Import MAC Address notes
+- [ ] read SNA lab 4
 - [ ] Permission Level
 - [ ] Cisco Chapter 1
 - [ ] 1h 45 of CTFs
+- [ ] InterVLAN
+- [ ] Bootdisk Virtual Box and Partition
+- [ ] download virtualbox
+- [ ] download rocky
+- [ ] download ubuntu
 - [ ] INVP check
-- [ ] Intro to Heap
 ## Dust
 - [ ] add the `ls -al` output
+- [ ] Import MAC Address notes
 - [ ] add SSH process to [[Configuring Secure Remote Access|SSH]] (from ISFT)
-- [ ] SNA Tutorial 2 Notes
+- [ ] Intro to Heap
 - [ ] Open Source: Permissive
 - [ ] IPv4
 - [ ] IPv6

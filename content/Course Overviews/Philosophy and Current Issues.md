@@ -4,6 +4,7 @@ tags:
   - Philosophy
 aliases:
   - Philosophy
+  - FIS
 ---
 ![[Philosophy and Current Issues.base]]
 

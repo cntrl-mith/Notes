@@ -10,6 +10,7 @@ aliases:
   - MAC Address Table
   - Learn and Forward
   - Frame Check Sequence (FCS)
+  - Switching Methods
 ---
 ## Switching in Networking
 Two terms are associated with frames entering or leaving an interface:
@@ -57,7 +58,7 @@ We've sorted out that switches learn the MAC address and then forward in the [[#
 - Cisco’s *preferred* switching method.
 - *Slower* than [[#Cut-through Switching]], but more error-free.
 - **Error Checking**
-  Checks the [[#Frame Check Sequence (FCS)|FCS]] for CRC (Cyclic Redundancy Check) errors. Bad frames will be discarded.
+  Checks the [[#Frame Check Sequence (FCS)|FCS]] field for [[#Cyclic Redundancy Check (CRC)|CRC]] errors. Bad frames will be discarded.
 - **Buffering**
   The ingress interface buffers the frame while it checks the FCS. 
   This also allows the switch to ==adjust== to a potential difference in speeds between the ingress and egress ports.
@@ -77,7 +78,42 @@ We've sorted out that switches learn the MAC address and then forward in the [[#
 >
 >Too *big*, and then the packets start sitting in the queue longer than they need to, and it costs more.
 #### Frame Check Sequence (FCS)
+FCS is an extra **error-detecting code** added to a frame. It's basically hashing for frames.
 
+When transmitting, the source calculates the FCS value based on the data. The destination upon receiving the frame can then use the data they received to *recalculate* the FCS value and cross-check it. 
+
+If it matches, then there's no errors. If there's a mismatch, then the frame must be corrupted and thus **discarded**. 
+
+Note that FCS is only for error-detection, *error-recovery* is instead entirely up to the transmission protocol. Ethernet doesn't take any actions for recovery, whereas TCP retransmits the corrupted frames.[^2]
+
+There are a few **different techniques** used to calculate the FCS codes.
+##### Simple Parity Check
+A **parity bit** is added to the frame for error detection. There're two types — odd and even parity checking.
+
+| Data contains:    | Odd Parity Check | Even Parity Check |
+| ----------------- | ---------------- | ----------------- |
+| Odd number of 1s  | parity bit = 0   | parity bit = 1    |
+| Even number of 1s | parity bit = 1   | parity bit = 0    |
+Here, parity bits form the part of the frame as FCS code.
+##### Two-Dimensional Parity Check
+Parity bits are calculated for *each row* and *each column* and appended to the data frame. Calculation of parity bits for individual rows or columns is similar to a [[#Simple Parity Check]]. 
+
+In this technique, the combination of the parity bits of all rows and columns forms the FCS code.
+##### Checksum
+1. Data is divided into multiple segments.
+2. All segments are added using **1's complement**.
+3. The obtained sum is **complemented** to get the checksum.
+4. The checksum is sent along with other segments to the destination. 
+
+On the *receiver*'s end, the sum of all the segments is calculated using 1's complement and then obtained sum is complemented. If the **final result is zero** then the transmission is considered successful else the frame is discarded.
+
+Sometimes, the checksum is considered as FCS code for the CRC error detection algorithm.
+##### Cyclic Redundancy Check (CRC)
+By far one of the ==most popular==, a sequence of *redundant* bits (CRC bits) is added to the end of the data unit so that the resulting data is **exactly divisible** by a predetermined binary number.
+
+At the receiver end, data is divided by that predetermined number. If the **remainder comes out to be zero** then the frame is accepted, else it is discarded. 
+
+In this algorithm, CRC bits and FCS bits are considered the same thing.
 ### Cut-through Switching
 - Forwards the frame *immediately* after determining the destination MAC address of an incoming frame and the egress port.
 - **Fragment (Frag) Free method**
@@ -91,3 +127,5 @@ We've sorted out that switches learn the MAC address and then forward in the [[#
 ![[Cut-through Switching.png|600]]
 
 [^1]: [Network Switch Buffer Size Explained](https://www.come-star.com/blog/network-switch-buffer-size-explained/)
+
+[^2]: [GeekforGeeks: What is Frame Check Sequence](https://www.geeksforgeeks.org/computer-networks/what-is-frame-check-sequence/)
