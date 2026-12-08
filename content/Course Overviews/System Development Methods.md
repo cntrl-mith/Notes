@@ -5,7 +5,7 @@ aliases:
   - SDM
 ---
 
-![[System Development MEthods.base]]
+![[System Development Methods.base]]
 
 
 **Assessment:**

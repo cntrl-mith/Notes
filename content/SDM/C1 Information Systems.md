@@ -1,4 +1,7 @@
 ---
+aliases:
+  - tender process
+draft: false
 tags:
   - System_Design
 ---
@@ -49,4 +52,4 @@ There are two types of methodologies:
 		- Spiral
 		- RUP (obsolete)
 	- think of these as for creating *specialised* types of software
-	- See [[C5 Agile Methodologies]] for agile principles
+	- See [[Agile Principles]] for agile principles

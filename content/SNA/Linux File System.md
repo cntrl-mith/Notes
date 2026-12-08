@@ -3,10 +3,12 @@ aliases:
   - SUID
   - GUID
   - Sticky Bit
+  - Linux File System
 draft: false
 tags:
   - SNA
   - Linux
+  - computer-architecture
 ---
 ## Linux File System
 ![[Linux File System.png|600]]
@@ -152,3 +154,14 @@ SUID means that when the file is executed, it is executed with the same permissi
 When the file is executed, the user executing the file will have the same permission as the group owner of the file. If applied to a directory, all subdirectories and files created within it **inherit the same group ownership**.
 #### Sticky Bit
 All the files in a directory with sticky bit can only be deleted or renamed by the **file owners** or the **root**.
+## Windows vs Linux File System
+
+| Feature           | Linux | Windows |
+| ----------------- | ----- | ------- |
+| Structure         |       |         |
+| Case Sensitivity  |       |         |
+| File Path Format  |       |         |
+| Hidden Files      |       |         |
+| User Permissions  |       |         |
+| Root/Admin Access |       |         |
+| File Ownership    |       |         |

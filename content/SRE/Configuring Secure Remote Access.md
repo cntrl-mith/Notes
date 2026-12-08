@@ -3,9 +3,9 @@ aliases:
   - SSH
   - Telnet
 draft: false
+pothole: true
 tags:
   - networking
-  - pothole
 ---
 ## Secure Remote Access
 Secure remote access is about allowing us safe access to an stuff from a ==remote location==.
@@ -92,7 +92,7 @@ To display the **version and configuration data** for SSH on the device that you
 | Host-based Authentication   | In principle **independent** of client network address, and so can work with proxying, mobile client, etc.                | Rhosts RSA is effectively **tied to client host address**, limitng usefulness.[^2]                                                    |
 | Key Replacement             | Periodic replacement of session keys.                                                                                     | N/A                                                                                                                                   |
 
-
+%%add in the SSH process, potentially move parts to a separate note for secure remote access%%
 
 [^1]: [IP with Ease: SSH version 1 and 2 Detailed Comparison](https://ipwithease.com/cisco-ssh-version-1-and-2-detailed-comparison/)
 

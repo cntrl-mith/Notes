@@ -10,18 +10,20 @@ tags:
 ## Strive
 - [x] FIS discussions
 - [x] progression form
-- [ ] Frame Check Sequence (FCS)
+- [x] Frame Check Sequence (FCS)
 - [ ] Anki
-- [ ] read SNA lab 4
+- [ ] Bootdisk Virtual Box and Partition
+- [ ] organise SDM notes
 - [ ] Permission Level
+- [ ] read SNA lab 4
 - [ ] Cisco Chapter 1
 - [ ] 1h 45 of CTFs
 - [ ] InterVLAN
-- [ ] Bootdisk Virtual Box and Partition
 - [ ] download virtualbox
 - [ ] download rocky
 - [ ] download ubuntu
 - [ ] INVP check
+- [ ] revise NiteCTF archive
 ## Dust
 - [ ] add the `ls -al` output
 - [ ] Import MAC Address notes
@@ -37,5 +39,6 @@ tags:
 - [ ] create a certificate folder
 - [ ] back up files
 - [ ] burpsuite practice
+- [ ] create linkedin
 
 SKR: barucormorant

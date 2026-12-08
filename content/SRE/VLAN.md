@@ -93,7 +93,7 @@ Any frames sent by the PC will hit the trunk ports on the two switches *untagged
 >[!Info] MAC Address Bit-Reversed Notation
 >The difference between MAC **canonical** and **non-canonical** format is that the bits within each byte are ==transposed==.
 >
->The reason we have this is IEE 802.3 (Ethernet) and IEE 802.4 (Token Ring) sends the bytes with the *least* significant bit first, aka canonical.
+>The reason we have this is IEE 802.3 (Ethernet) and IEE 802.4 (Token Bus) sends the bytes with the *least* significant bit first, aka canonical.
 >
 >But IEEE 802.5 (Token Ring) and IEEE 802.6 (FDDI) sends bytes over the wire with the *most* significant bit first, aka non-canonical.
 ## Voice VLAN Mechanisms

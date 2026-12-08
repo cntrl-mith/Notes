@@ -1,9 +1,10 @@
 ---
+aliases:
+  - 
+draft: false
 tags:
   - System_Design
 ---
-# Agile Principles
-
 There are 12 Agile Principles, taken from the *Agile Manifesto*.
 ### 1. Achieve Customer satisfaction by early and continuous delivery of valuable software.
 - *valuable* means functional software.
@@ -53,5 +54,3 @@ There are 12 Agile Principles, taken from the *Agile Manifesto*.
 ### 12. Regularly, the team reflects on how to become more effective, and adjusts accordingly.
 - After everything, sit down and discuss lessons learnt.
 - This part is important but often neglected.
-
-# Agile Methodologies

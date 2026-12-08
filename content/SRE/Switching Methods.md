@@ -78,6 +78,8 @@ We've sorted out that switches learn the MAC address and then forward in the [[#
 >
 >Too *big*, and then the packets start sitting in the queue longer than they need to, and it costs more.
 #### Frame Check Sequence (FCS)
+>[!Info] FCS won't come out in exams, this is my extra notes!
+
 FCS is an extra **error-detecting code** added to a frame. It's basically hashing for frames.
 
 When transmitting, the source calculates the FCS value based on the data. The destination upon receiving the frame can then use the data they received to *recalculate* the FCS value and cross-check it. 
@@ -119,8 +121,10 @@ In this algorithm, CRC bits and FCS bits are considered the same thing.
 - **Fragment (Frag) Free method**
   Checks the destination and ensures the frame is at least *64* bytes. This will eliminate runts.
 - appropriate for switches that need ==<10 microseconds latency==
-- Doesn't check [[#Frame Check Sequence (FCS)|FCS]], can propagate **errors**, which may lead to bandwidth issues if there're too many.
-- Can't support ports with **differing speeds** going from ingress to egress.
+- **No Error-Checking**
+  Doesn't check [[#Frame Check Sequence (FCS)|FCS]], can propagate errors, which may lead to bandwidth issues if there're too many.
+- **Dies if Speed Diff**
+  Can't support ports with differing speeds going from ingress to egress.
 - Used for live streaming, live broadcasts etc.
 - *Faster* than [[#Store-and-Forward Switching]], but more prone to errors.
 

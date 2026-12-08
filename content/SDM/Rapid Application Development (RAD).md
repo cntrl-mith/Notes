@@ -1,37 +1,32 @@
 ---
 aliases:
   - RAD
+  - prototype cycle
 draft: false
+Pothole: true
 tags:
-  - SDM
   - System_Design
+  - InfoSys_Methodology
 ---
-Divided into 
-- **process-oriented**
-  Automates the process. Take a shopping mall for example, the process of putting things in your cart and checking out.
-  *ex:* Scrum, XP, RAD, Kanban, DSDM
-- **people-oriented**
-  Doesn't have a fixed process; different people might use it differently. Like instagram, an influencer, a casual user, and a lurker isn't going to use it the same way.
-  
-  Can be a bit more challenging to make. 
-  *ex:* RUP, Cats, Spiral, DSDM (it's both)
-## Rapid Application Development (RAD)
 Enables ==faster== development with certain penalties.
 ### Phases
 1. Requirements Analysis and Quick Design
-2. Prototype Cycles
-   (Develop, Demonstrate, Refine)
+2. [[#Prototype Cycle]]
 3. Testing
 4. Deployment
 
 Notice how there's no **Planning** and **Maintenance** phase.
+#### Prototype Cycle
+1. Develop
+2. Demonstrate
+3. Refine
 ### Strategies
 1. Use experts.
 	- "expert" here means someone who has experience doing similar work. They make less mistakes and complete work faster, but will cost more money.
 2. Remove unnecessary process.
 	- Non-essential items like documentation can be skipped.
 	- Can cause issues down the line.
-	- Different from [[C5 Agile Methodologies#10. Simplicity, the art of maximising the amount of work not done, is essential.|simplicity]].
+	- Different from [[Agile Principles#10. Simplicity, the art of maximising the amount of work not done, is essential.|simplicity]].
 3. Use tools (CASE tools).
 	- CASE stands for Computer Aided Software Engineering.
 	- Case tools refers to any kind of software tools used for the project, like MS word, gantt chart etc.
@@ -66,49 +61,3 @@ Notice how there's no **Planning** and **Maintenance** phase.
 - Stresses the mechanics of the system itself and does not emphasise the company's strategic business needs.
 - The risk is that while the system works well in the short-term, corporate and long-term objectives aren't met.
 - Accelereated time cycles allows less room to develop quality, consistency and design standards.
-## Rational Unified Process (RUP)
-Lect's not gonna over this since it's obsolete.
-
-Made popular by IBM in the 80s. They came up with it for their internal process; after all, if you're using their systems you tend to also use their methodologies.
-
-IBM started focusing on supercomputers and mainframes instead of small enterprises, and stopped using RUP.
-
-==It won't be covered in exams or assignment.==
-## Extreme Programming (XP)
-- very flexible methodology
-- adopts most of the agile principle
-- Used for projects that requires a lot of code, like:
-	- games
-	- AI
-	- statistical software
-### Framework
-It's a bit messy in the sense that you can move into any stage at any time, there's no proper flow.
-
-![[Extreme Programming Framework.png|400]]
-
-If you're developing 7 levels of a game, XP treats every level as a separate process. You can plan for, budget, finish, and sell level 1 before doing it all over again with level 2, even with separate teams.
-
-One of the biggest problems, consequently, is that you can't estimate what the final budget of the entire project will be.
-
-- iteration plan: the prototyping cycle from before
-- Acceptance Testing: test everything with the customer
-- Pair negotiation: negotiate with customers about everything
-- Unit Testing: **thorough** testing
-- pair programming: for *complex* parts of the code, have two people working on one computer
-- stand up meeting; short meeting devs have among themselves
-### Core Values
-- Communication
-- Simplicity
-- Feedback
-- Courage
-### Practices
-- refactoring the code
-- owning the code collectively
-- continuous integration
-- on-site customer
-- system metaphor
-- small releases
-- forty-hour week
-- coding standards
-### Techniques
-## Spiral

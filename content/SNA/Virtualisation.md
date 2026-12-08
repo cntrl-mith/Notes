@@ -8,7 +8,7 @@ tags:
   - SNA
   - computer-architecture
   - Linux
-  - pothole
+pothole: true
 ---
 ## Virtualisation
 Virtualization means sharing a single *physical* instance of a resource or an application among multiple customers and organizations at one time. 

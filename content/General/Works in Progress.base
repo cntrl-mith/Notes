@@ -10,4 +10,4 @@ views:
     name: Potholes
     filters:
       and:
-        - file.hasTag("pothole")
+        - Pothole == true
