@@ -37,8 +37,9 @@ A VLAN (Virtual Local Area Network) is a **logical** grouping of devices, allowi
 - Dedicated to **user-generated traffic** (email & web traffic).
 - **VLAN 1** is the default data VLAN, since all interfaces are assigned to it.
 #### Native VLAN
+- Special VLAN whose traffic is on the [[#802.1Q]] trunk *without* any VLAN tag. 
+- It helps **support untagged frames**; without a native VLAN, untagged frames are dropped.
 - Used for **[[#VLAN Trunks|trunk]] links** only.
-- All frames are tagged on an **802.1Q** trunk link except for those on the native VLAN.
 - VLAN 1 is the native VLAN by default.
 #### Management VLAN
 - Used for the **[[Configuring Secure Remote Access|SSH/Telnet]] VTY traffic**.
@@ -62,18 +63,23 @@ The VLAN identifier is a ==tag== that is encapsulated with the data and identifi
 
 Generally, 802.1Q is used over ISL since it has less overhead. [^1]
 #### Native VLAN Tagging
-- Tagging is typically done on **all** VLANs.
-- The use of a [[#Native VLAN]] was designed for **legacy** use, like the hub in the [[Native VLANs and 802.1Q Tagging.png|example]] below.
-- **Both** ends of a [[#VLAN Trunks|trunk]] link must be configured with the *same* native VLAN.
-- Each trunk is configured *separately*, so it is possible to have a different native VLANs on separate trunks, a mismatch.
+Tagging is usually done on **all** VLANs, but if you have devices that ==don't tag their frames== like a hub,or traffic that isn't coming out of a VLAN, those frames end up getting dropped.
 
-If you have a **hub** between two switches connected with a trunk and you have a PC connected to said hub, then you will definitely receive untagged frames on the trunk ports. 
+A [[#Native VLAN]] is able to **handle untagged traffic** on the [[#802.1Q]] trunk link, ensuring network flexibiltiy & backward compatibility.
 
-Take a look at the opposite diagram:
+**Both ends** of a [[#VLAN Trunks|trunk]] link must be configured with the same native VLAN, since it'll detect and identify traffic coming from each end of a trunk link.
 
-![[Native VLANs and 802.1Q Tagging.png|500]]
+>[!Warning]  Native VLAN Mismatch
+>Each trunk is configured *separately*, so it is possible to have a different native VLANs on separate trunks, resulting in a mismatch.
+>
+>A mismatch can lead to misrouted traffic and connectivity issues.
 
-Any frames sent by the PC will hit the trunk ports on the two switches *untagged*, so the switches ==can't identify them==. That's why we must configure the native VLAN, otherwise these frames will be dropped.
+>[!Example] Legacy Hub Without VLAN
+>If you have a **hub** (which doesn't support tagged frames) between two switches connected with a trunk and you have a PC connected to said hub, then you will definitely receive untagged frames on the trunk ports. 
+>
+>![[Native VLANs and 802.1Q Tagging.png|500]]
+>
+>Any frames sent by the PC will hit the trunk ports on the two switches *untagged*, so the switches ==can't identify them==. That's why we must configure the native VLAN, otherwise these frames will be dropped.
 #### 802.1Q 
 - 4 bytes (32 bits) long.
 - IEEE standard.

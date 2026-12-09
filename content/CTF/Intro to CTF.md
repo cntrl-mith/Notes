@@ -5,12 +5,13 @@ draft: false
 tags:
 - CTF
 ---
-## Overview
-### Gamification
-Applying the characteristics of *game elements* (score, badge, leadership etc.), often to a *non-game* context (like academic learning).
-### Capture the Flag (CTF)
--  A [[#Gamification|gamification]] of cybersecurity, often incorporated into training.
-- **objective:** Enable learning new skills and sharpen tools learnt in a *hands-on* way.
+## Capture the Flag (CTF) Definition
+Gamification means applying the characteristics of *game elements* (score, badge, leadership etc.), often to a *non-game* context (like academic learning). CTFs are gamifications of cybersecurity often used for training.
+
+A big reason CTFs are so popular specifically in cybersec is because most practical offensive security actions are straight up **illegal**. CTFs are a ==hands-on== way to learn and sharpen skills without getting the Najib treatment.
+
+CTFs also tend to challenge teams of people, typically of 3-5 members though it can be unlimited.
+
 - **advantages:**
 	- builds critical thinking skills
 	- shows tenacity and passion to future employers
@@ -24,6 +25,30 @@ Applying the characteristics of *game elements* (score, badge, leadership etc.),
 - **videos:**
 	- https://www.youtube.com/watch?v=8ev9ZX9J45A
 	- https://www.youtube.com/watch?v=uNV74WOBswQ
+### CTF Formats
+CTF formats broadly fall into two categories.
+
+**Jeopardy-style CTFs** provide a bunch of different challenges that requires us to find a **flag** (a string of words) to solve, which serves as proof that we hacked the system. 
+
+The challenges vary in categories and difficulty. Higher difficulties yield more points. They usually have a title, description (both of which can give **hints**) and a file to download or link to go to.
+
+For example, a CTF challenge called *SHA1lCode* has something to do with SHA1 hashes and shellcode, maybe writing shellcode in the form of sha1 hashes.
+
+**Attack-Defense CTFs** also have flags as proof of hacks, but instead of solving challenges, teams compete against each other by attempting to hack into the other's systems and **steal their flags** while preventing the enemy team from doing the same.
+
+**TLDR: Jeopardy is PVE while attack-defense is PVP.**
+## CTF Rules
+- no flag sharing
+- CTF Rules - Ph0wn CTF
+- Code of Conduct - Ph0wn CTF
+## CTF Categories
+### Cryptography
+### Web Vulnerabilities
+### Reverse Engineering
+Usually comes with an executable that checks hte 
+### Binary Exploitation
+### (Computer + Network) Forensics
+
 ## Definition of Terms
 - **Cryptography**
 	- method of protecting data using codes
@@ -47,10 +72,6 @@ Applying the characteristics of *game elements* (score, badge, leadership etc.),
 	- Any challenge to examine and process a *hidden* piece of information out of static data files (non-executable files like pictures)
 	- https://trailofbits.github.io/ctf/forensics/ 
 	- https://cybertalents.com/competitions/digital-forensics-ctf
-## CTF Rules
-- no flag sharing
-- CTF Rules - Ph0wn CTF
-- Code of Conduct - Ph0wn CTF
 ## CTF Resources
 For beginners:
 - https://tryhackme.com/
@@ -71,5 +92,4 @@ For beginners:
 - CTF is a fairly rare module, with APU apparently being the only university to implement it in Malaysia.
 - Attempt CTFs every day, do a different type each day (Monday cryptography, Tuesday web vuln etc.)
 - Do *only* these categories of CTF for now. Other categories like General Skills, AI and Blockchain are less important for the module and cybersecurity.
-- Perform write-ups after solving CTFs, make them short bullet-points. Feel free to do them in other languages.
-- 
+- Perform **write-ups** after solving CTFs, make them short bullet-points. Feel free to do them in other languages.

@@ -8,17 +8,16 @@ tags:
 ## Mnemosyne
 - [ ] 
 ## Strive
-- [x] FIS discussions
-- [x] progression form
-- [x] Frame Check Sequence (FCS)
-- [ ] Anki
+- [ ] T5
+- [ ] T6
+- [ ] InterVLAN
+- [ ] Intro to CTF note
 - [ ] Bootdisk Virtual Box and Partition
-- [ ] organise SDM notes
+- [ ] CTF Practice
 - [ ] Permission Level
+- [ ] Anki
 - [ ] read SNA lab 4
 - [ ] Cisco Chapter 1
-- [ ] 1h 45 of CTFs
-- [ ] InterVLAN
 - [ ] download virtualbox
 - [ ] download rocky
 - [ ] download ubuntu

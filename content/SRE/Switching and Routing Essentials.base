@@ -1,9 +1,16 @@
 views:
   - type: table
-    name: View
+    name: Notes
     filters:
       and:
         - file.hasTag("networking")
+        - '!file.hasTag("tutorial")'
     order:
       - file.name
       - aliases
+  - type: table
+    name: Tutorials
+    filters:
+      and:
+        - file.hasTag("networking")
+        - file.hasTag("tutorial")
