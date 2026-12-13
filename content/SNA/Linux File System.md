@@ -4,6 +4,7 @@ aliases:
   - GUID
   - Sticky Bit
   - Linux File System
+  - File Permissions
 draft: false
 tags:
   - SNA

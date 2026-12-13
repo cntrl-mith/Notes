@@ -1,6 +1,7 @@
 ---
 aliases:
-- 
+- Basic Router Configuration
+- Loopback Interface
 draft: false
 tags:
 - networking
@@ -13,7 +14,7 @@ The following initial configuration tasks should always be performed, *regardles
 
 ![[Router Configure Name and Password.png|500]]
 ![[Router Configure Legal Banner.png|600]]
-### Configure Rotuer Interfaces
+### Configure Router Interfaces
 A feature that *differs* between routers and switches is the **interface type** supported. 
 
 For example, Layer 2 switches support **LANs**; therefore they have mutiple *FastEthernet* or *Gigabit Ethernet* ports. 

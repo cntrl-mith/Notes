@@ -42,36 +42,28 @@ For example, a CTF challenge called *SHA1lCode* has something to do with SHA1 ha
 - CTF Rules - Ph0wn CTF
 - Code of Conduct - Ph0wn CTF
 ## CTF Categories
-### Cryptography
-### Web Vulnerabilities
-### Reverse Engineering
-Usually comes with an executable that checks hte 
-### Binary Exploitation
-### (Computer + Network) Forensics
 
-## Definition of Terms
-- **Cryptography**
-	- method of protecting data using codes
-	- *crypt* = hidden/vault, *graphy* = writing
-- **Web Vulnerabilities**
-	- https://owasp.org/www-community/vulnerabilities/  
-	- *In CTF:* web security challenges where the user needs to exploit a bug to gain higher-level privilege
-	- *common vulnerabilities:*
-		- lack of input validation on user input
-		- lack of sufficient logging
-		- fail-open error handling (changing directories in a server)
-		- improperly closing the database connection
-- **Reverse Engineering**
-	- *In CTF:* process of taking a compiled (machine code, bytecode) program and converting it back to a ==human-readable== form
-	- requires high-skill
-- **Binary Exploration**
-	- broad topic about finding & exploiting a vulnerability in a program to gain control of a *shell* or *modifying the program's functions*
-	- given flawed programs to exploit; usually needs to be **reverse-engineered** to be solved
-	- *Tools:* Terminal, GNU Debugger (gdb), gef, IDA
-- **Forensics** (Computer + Network)
-	- Any challenge to examine and process a *hidden* piece of information out of static data files (non-executable files like pictures)
-	- https://trailofbits.github.io/ctf/forensics/ 
-	- https://cybertalents.com/competitions/digital-forensics-ctf
+|                        | Crypto            | Web Vuln             | Reverse Engineering                                                  | Pwn                                           | Forensics                           |
+| ---------------------- | ----------------- | -------------------- | -------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------- |
+| (Typically) gives you: | Encrypted Text.   | URL to a website.    | Executable.                                                          | Executable, ip address and port.              | Static data files.                  |
+| Task                   | Decrypt the text. | Exploit the webpage. | Understand the implemented algorithm & deduce the correct input key. | Develop an exploit to use against the server. | Obtain hidden piece of information. |
+
+### Cryptography
+About solving encrypted text. Ranges from simple self-made ciphers or weak random generators to really advanced and mathematical stuff.
+### Web Vulnerabilities
+You get a URL to a website, and must exploit the webpage to gain the flag.
+### Reverse Engineering
+Usually comes with an **executable** (local program) that implements an algorithm to check an input key. Finding the correct key, which is often already the correct flag, solves it.
+
+SO we need to be able to ==understand the implemented algorithm== behind the program to deduce the correct input key.
+### Binary Exploitation (PWN)
+Also comes with an **executable**, but it comes with an **ip address** and **port** of a server running this program.
+
+We have to figure out the *vulnerability* in the program and how to exploit it to gain remote code execution. We ==develop our exploit locally== then use it against the server, like custom making a key to fit a lock. If successsful, we'll be able to get the flag from the server.
+
+Can range from simple *buffer overflows* to advanced *heap fengshui* stuff.
+### (Computer + Network) Forensics
+Any challenge that involves examining & processing a **hidden piece of information** out of static data files (non-executables).[^1]
 ## CTF Resources
 For beginners:
 - https://tryhackme.com/
@@ -86,10 +78,10 @@ For beginners:
 ## CTF Strategies
 - Analysis and Exercises for Engaging Beginners in Online CTF Competitions for Security Education 
 - New Approaches to Cybersecurity Education: CTF 101 Elective
-# References
-- https://community.owasp.org/vulnerabilities/
 # Lecturer's Add-Ons
 - CTF is a fairly rare module, with APU apparently being the only university to implement it in Malaysia.
 - Attempt CTFs every day, do a different type each day (Monday cryptography, Tuesday web vuln etc.)
 - Do *only* these categories of CTF for now. Other categories like General Skills, AI and Blockchain are less important for the module and cybersecurity.
 - Perform **write-ups** after solving CTFs, make them short bullet-points. Feel free to do them in other languages.
+
+[^1]: https://trailofbits.github.io/ctf/forensics/

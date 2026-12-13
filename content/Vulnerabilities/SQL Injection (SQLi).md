@@ -1,8 +1,8 @@
 ---
 aliases:
-  - 
+- SQLi
 draft: true
 tags:
-  - networking
-  - tutorial
+- vulnerabilities
+- SQL
 ---

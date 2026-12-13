@@ -8,6 +8,7 @@ draft: false
 tags:
   - Networking
 ---
+**One Question in Final Exam will always be on VLAN.**
 ## VLAN Basics
 ### VLAN Definition
 A VLAN (Virtual Local Area Network) is a **logical** grouping of devices, allowing them to behave ==like they're on the same local network== even if that's not the case.

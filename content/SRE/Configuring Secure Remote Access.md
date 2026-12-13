@@ -3,9 +3,9 @@ aliases:
   - SSH
   - Telnet
 draft: false
-pothole: true
 tags:
   - networking
+  - pothole
 ---
 ## Secure Remote Access
 Secure remote access is about allowing us safe access to an stuff from a ==remote location==.

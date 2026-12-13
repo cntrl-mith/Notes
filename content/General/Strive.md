@@ -8,22 +8,25 @@ tags:
 ## Mnemosyne
 - [ ] 
 ## Strive
-- [ ] T5
-- [ ] T6
-- [ ] InterVLAN
-- [ ] Intro to CTF note
-- [ ] Bootdisk Virtual Box and Partition
-- [ ] CTF Practice
+- [x] Portswigger SSRF
+- [x] T5
+- [x] T6
+- [ ] Announcement
+- [ ] create an Events channel
+- [ ] SQLi
+- [ ] STP
+- [ ] THM Advent of Cyber
+## Dust
 - [ ] Permission Level
+- [ ] CTF Practice
+- [ ] Bootdisk Virtual Box and Partition
+- [ ] Cisco Commands Update
 - [ ] Anki
-- [ ] read SNA lab 4
 - [ ] Cisco Chapter 1
 - [ ] download virtualbox
 - [ ] download rocky
 - [ ] download ubuntu
 - [ ] INVP check
-- [ ] revise NiteCTF archive
-## Dust
 - [ ] add the `ls -al` output
 - [ ] Import MAC Address notes
 - [ ] add SSH process to [[Configuring Secure Remote Access|SSH]] (from ISFT)
@@ -39,5 +42,6 @@ tags:
 - [ ] back up files
 - [ ] burpsuite practice
 - [ ] create linkedin
+- [ ] [Obfuscating attacks using Encodings](https://portswigger.net/web-security/essential-skills/obfuscating-attacks-using-encodings#obfuscation-via-double-url-encoding)
 
 SKR: barucormorant

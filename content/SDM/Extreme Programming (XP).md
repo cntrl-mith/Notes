@@ -5,7 +5,7 @@ draft: false
 tags:
   - System_Design
   - InfoSys_Methodology
-Pothole: true
+  - Pothole
 ---
 ## Extreme Programming (XP)
 - very flexible methodology

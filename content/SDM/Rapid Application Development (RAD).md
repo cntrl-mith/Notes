@@ -1,12 +1,12 @@
----
+4---
 aliases:
   - RAD
   - prototype cycle
 draft: false
-Pothole: true
 tags:
   - System_Design
   - InfoSys_Methodology
+  - Pothole
 ---
 Enables ==faster== development with certain penalties.
 ### Phases
