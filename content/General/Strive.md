@@ -8,13 +8,12 @@ tags:
 ## Mnemosyne
 - [ ] 
 ## Strive
-- [x] Portswigger SSRF
-- [x] T5
-- [x] T6
+- [x] Class Diagram
+- [ ] STP
+- [ ] create SRE folder, send to lecturer
 - [ ] Announcement
 - [ ] create an Events channel
 - [ ] SQLi
-- [ ] STP
 - [ ] THM Advent of Cyber
 ## Dust
 - [ ] Permission Level

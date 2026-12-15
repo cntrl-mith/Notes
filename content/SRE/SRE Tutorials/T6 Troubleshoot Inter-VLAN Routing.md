@@ -22,6 +22,9 @@ Use commands like:
 | S1's `G0/1` is in access mode, which can't carry traffic for multiple VLANs. | Change it to trunk mode with `switchport mode trunk`.               |
 | R1's `G0/1.10` is administratively shutdown.                                 | Turn it back on with `no shutdown`.                                 |
 | R1's `G0/1.10` and `G0/1.30` have incorrect encapsulations.                  | Remove the encapsulations and add them again properly.              |
+
+>[!Warning] Exam Troubleshooting Questions
+>Note that our exam may also have similar troubleshooting questions, where the question shows us the result of the `show running-config` command and we're asked to find the incorrect configuration.
 ### PC3's Incorrect Default Gateway
 This one we can just discover when we check PC3's ip configuration, and directly change it.
 ### S1 G0/1 INcorrect Switchport Mode

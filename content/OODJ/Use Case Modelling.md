@@ -1,6 +1,5 @@
 ---
 aliases:
-  - UML (Unified Modeling Language)
   - Use Case Specification
   - Use Case Diagram
 draft: false
@@ -49,12 +48,14 @@ It works like a contract between the end user and software developers. It's grea
 - representation: A line with a *triangular arrow head* pointing inward from the specialised use case to the general use case.
 - For example, "rent car" and "rent bike" are specialised vers. of the general "rent vehicle".
 #### 6. Include
-- Occurs when a chunk of ==behavior is similar== across more than one use case.
+- When it's something that ==always happens== as part of the use case.
+  **ex:** When you withdraw money, you must always verify your pin first.
 - representation: A *dotted line* labeled \<\<include>> which begins at the base use case and ends with an *arrow* outwards to the include use case.
   ![[Use Case Diagram Include.png|400]]
 #### 7. Extend
-- **Extend**
-  A *dotted line* labeled \<\<extend>> with an *arrow* inwards to the base case (opposite direction of Include). The base case declares "extension points".
+- When it's an ==optional== part of the use case.
+  **ex:** When you borrow a book, you pay a late fine *if* the book is overdue.
+- A *dotted line* labeled \<\<extend>> with an *arrow* inwards to the base case (opposite direction of Include). The base case declares "extension points".
   ![[Use Case Diagram Extend.png|400]]
 
 >[!Question] Difference between Generalisation and Extend?
