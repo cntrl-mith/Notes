@@ -114,7 +114,7 @@ It follows **MOSCOW** rule:
 	- We can substitute the user with the product owner for the demonstration part in Scrum.
 - During a sprint, the developer team should also do 
 - A **sprint review** and **retrospective** is done after each sprint.
-### Daily Stand UP Meetings
+### Daily Stand Up Meetings
 Everyone must stand in a circle, then depending on the meeting time, take turns to talk about 3 things.
 
 If it's early in the **morning**:
@@ -140,5 +140,50 @@ The reason to stand is twofold: standing means we all want to get this **done as
 - Done by the dev team, the [[#Scrum Master]] can attend as an observer.
 
 principle 1, 3, 12
+### Sprint Review
+- smaller meeting **within your team** to discuss what could've been done better
+- faster, 30mins~
+- done after every sprint
+### Sprint Retrospective
+- bigger meetign with all the teams, scrum master, and product owner.
+- called any time, by the Scrum Master, though anyone can try to call one
+  *ex: after 3 sprints*
+- Discusses the problems, learn from each other.
+- usually longer, 2-3 hours~
+## Scrum Board
+- Basically a display of board, used to show the 
+- inspired by Kanban (not covered in syllabus, but important to know).
+- Similar to Kanban, divided into:
+	- Product Backlog (To-Do)
+	  Contains all of the compiled [[#User Stories]].
+	  Lists are sorted or colour-coded according to priority, usually by the product owner.
+	- Sprint Backlog (Doing)
+	  Members should **proactively** volunteer to pick up tasks from the list rather than be assigned them.
+	  this kind of sucks if the team is unenthusiastic.
+	  Team A starts a sprint (sprint 1) and writes it there, selecting their tasks, and team b does the same for sprint 2, So on and so forth.
+	  They can only pick tasks that are relevant to what they're doing or their skills.
+	  If a task isn't done, it's moved back to the sprint backlog, and if not done for ~45 days, then it's moved back to product backlog.
+	- Sprint (Also Doing)
+	  Tasks are moved here as they're being done during the sprint.
+	- Done (release of the product, doesn't really exist)
+## Kanban
+- the kanban board is the main framework of it.
+- Used to be a physical board, with post-its for tasks.
+- 3 categories:
+	- to do
+	- doing
+	- done
+- simple, but effective
+
+Imagine you're arranging a birthday, and in the todo you have the cake, deco, balloons, fish meat etc. THese are all in the todo.
+
+Your mother is going to the store, so she can get ingredients. She writes her name and moves the postits for cake, fish meat under.
+
+When she gets back from the market successful, she moves the tasks she's completed to the **done** category.
+
+But let's say she can't find a cake she's satisfied with, she can either leave it here, to say she's gonna look for a cake again tomorrow. She'll still be responsible for it. Otherwise, she can decide she doesn't wanna and move it back to the **todo** list, so anybody can pick it up again.
+
+Through these categories, we can see the progress of the overall project, and what tasks are being carried out.
+
 
 [^1]: The customer still gives direct input when it comes to major decisions.

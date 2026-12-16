@@ -8,14 +8,13 @@ tags:
 ## Mnemosyne
 - [ ] 
 ## Strive
-- [x] Class Diagram
 - [ ] STP
-- [ ] create SRE folder, send to lecturer
-- [ ] Announcement
-- [ ] create an Events channel
 - [ ] SQLi
 - [ ] THM Advent of Cyber
+- [ ] sign up for RCCE
+- [ ] update Networking Commands
 ## Dust
+- [ ] read through SDM assignment and assign directives
 - [ ] Permission Level
 - [ ] CTF Practice
 - [ ] Bootdisk Virtual Box and Partition
