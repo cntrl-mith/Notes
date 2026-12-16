@@ -11,6 +11,17 @@ tags:
 - **Pricing:** how much you charge customers.
 
 When you ==apply for a loan or ask for investors==, you need a business model to help present your business idea and how it'll make you money.
+
+It has 9 components:
+1. Key Partners
+2. Key Activities
+3. key Resources
+4. Customer Segments (from [[C3 Market Segmentation#Types of Market Segments]])
+5. revenue stream
+6. core structure
+7. channels
+8. Customer Relationship
+9. Value Proposition
 ### Pricing
 When pricing your products, the following points have to considered:
 - **Price based on the value the product creates instead of cost.**
