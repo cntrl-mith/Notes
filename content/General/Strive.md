@@ -6,10 +6,9 @@ tags:
   - general
 ---
 ## Mnemosyne
-- [ ] text Raveesh at 8.30am
-- [ ] Ask SDM lect about the mysterious 6.0. at 8.00am
+- [x] text Raveesh at 8.30am
 - [ ] contact Keng Yew about FIS (after question writing)
-- [ ] Schedule SDM Assignment Meeting
+- [x] Schedule SDM Assignment Meeting
 	- Go over the summary & intro.
 	- Assign tasks and deadlines.
 	- Questions to ask lect.
@@ -17,8 +16,8 @@ tags:
 ## Strive
 First finish the mandatory SDM assignment summary and FIS questions writing for our part. Restart the Anki streak we keep dropping next. THM Advent of Cyber easy labs are next. Then we finish SQLi Union writeups, complete Cisco Etherchannels, and start working on RedHat. If we have time, we can finish the last 4 SQLi labs and their writeups.
 
-- [ ] read through SDM assignment & summarise
-- [ ] SDM assignment Introduction
+- [x] read through SDM assignment & summarise
+- [x] SDM assignment Introduction
 - [ ] import SAAD notes
 - [ ] FIS write question
 - [ ] SQLi Union Writeup

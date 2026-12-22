@@ -1,0 +1,23 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.hasTag("SAAD")
+        - '!file.hasTag("Courses")'
+    order:
+      - file.name
+      - aliases
+    sort: []
+    summaries: {}
+    columnSize:
+      file.name: 307
+  - type: list
+    name: List
+    filters:
+      and:
+        - file.hasTag("SAAD")
+        - '!file.hasTag("Courses")'
+    order:
+      - file.name
+    indentProperties: false

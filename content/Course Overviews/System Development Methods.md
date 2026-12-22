@@ -160,3 +160,18 @@ Tripzo Tour is a company that offers travel and tour packages to customers. It w
 		- vendor payment reports
 		- tour performance reports
 
+
+
+| Member   | Agile Principle | User Stories<br>As a \[user role] I want to \[action] so that \[goal]. |
+| -------- | --------------- | ---------------------------------------------------------------------- |
+| mithraan | 9,10            |                                                                        |
+| Santtosh | 11, 12          |                                                                        |
+| keith    | 1,2             |                                                                        |
+| liyi     | 3,4             |                                                                        |
+| joshua   | 5,6             |                                                                        |
+| thant    | 7,8             |                                                                        |
+User stories due end of this week. 
+## Questions for Lect
+1. The assignment mentions an existing system, are we meant to assume the problems related to the existing system?
+2. Mysterious 6.0
+3. Can we use the existing issues presented in the scenario for our user stories or should we come up with new issues for them?
