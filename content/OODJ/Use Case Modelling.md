@@ -2,6 +2,7 @@
 aliases:
   - Use Case Specification
   - Use Case Diagram
+  - UML
 draft: false
 tags:
   - java

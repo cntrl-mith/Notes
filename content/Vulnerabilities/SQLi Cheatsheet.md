@@ -6,6 +6,7 @@ tags:
 - SQL
 - vulnerabilities
 - cheatsheets
+- SQLi
 ---
 ### String Concatenation
 ### Substring
