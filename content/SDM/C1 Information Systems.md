@@ -4,6 +4,7 @@ aliases:
 draft: false
 tags:
   - System_Design
+  - SDM
 ---
 SDLC Phases:
 1. Planning

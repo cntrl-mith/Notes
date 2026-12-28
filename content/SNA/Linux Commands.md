@@ -31,7 +31,7 @@ The arguments can be [[Linux File System#Absolute Path|absolute path]] or [[Linu
 `cd ../..` moves up *two* levels, `cd ../../..` moves up *three* levels, so on and so forth until it reaches the **root** where it has no effect.
 
 Use `./` or just `.` as shorthand for the **current** directory.
-`cd ./fred` changes to the directory fred inside the current directory.
+For instance, if there's a directory named `fred` in the current directory, `cd ./fred` changes to that directory inside the current directory.
 ### List
 `ls` lists the contents of a specified directory, the working directory if none is given.
 

@@ -5,6 +5,7 @@ draft: false
 tags:
   - System_Design
   - InfoSys_Methodology
+  - SDM
 ---
 - Incredibly **popular**.
 - Flexible, can be scaled up.

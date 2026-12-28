@@ -1,4 +1,4 @@
-4---
+---
 aliases:
   - RAD
   - prototype cycle
@@ -7,6 +7,7 @@ tags:
   - System_Design
   - InfoSys_Methodology
   - Pothole
+  - SDM
 ---
 Enables ==faster== development with certain penalties.
 ### Phases

@@ -4,6 +4,8 @@ aliases:
 draft: false
 tags:
   - System_Design
+  - SDM
+  - Pothole
 ---
 There are 12 Agile Principles, taken from the *Agile Manifesto*.
 ### 1. Achieve Customer satisfaction by early and continuous delivery of valuable software.
@@ -27,9 +29,9 @@ There are 12 Agile Principles, taken from the *Agile Manifesto*.
 >
 >Instead, delivering a level is far better, allowing the customer to give feedback and conduct more testing.
 
-### 4. Close, daily cooperation between business-people and developers.
-- *business-people* here refers to the internal staff or other users of a system that isn't the customer.
-- This one was written because early on, developers tended to focus on customer needs while neglecting business-people.
+### 4. Close, daily cooperation between businesspeople and developers.
+- *businesspeople* here refers to the internal staff or other users of a system that isn't the customer.
+- This one was written because early on, developers tended to focus on customer needs while neglecting businesspeople.
 >[!Example] APU Website
 >Take APU's website for example, we have **customers** (students & other people) who use the website to find out things like *timetable*, *course details*, *intake dates*.
 >
@@ -37,7 +39,7 @@ There are 12 Agile Principles, taken from the *Agile Manifesto*.
 ### 5. Projects are built around motivated individuals, who should be trusted.
 - Developers should break away from **traditional office structure**; individuals should be motivated to innovate.
 - Reward employees for contributing ideas, not just doing work as they're told.
-### 6. Face-to-face or Real Time Conversation is the best form of communication. (Co-location)
+### 6. Face-to-face or Real-Time Conversation is the best form of communication. (Co-location)
 - The *default* should always be conversation. Written specifications or plans should be created only if need be.
 ### 7. software is the principal measure of progress.
 - Progress is defined only by working software, the quantity of documentation or the current phase is irrelevant.

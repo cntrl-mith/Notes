@@ -1,9 +1,10 @@
 ---
 aliases:
-  - RAD
+- 
 draft: false
 tags:
   - System_Design
+  - SDM
 ---
 Divided into 
 - **process-oriented**

@@ -1,13 +1,13 @@
 ---
 aliases:
-- Broadcast Storm
-- Layer 2 Loops
-draft: true
+  - Broadcast Storm
+  - Layer 2 Loops
+  - STP
+draft: false
 tags:
-- networking
+  - networking
 ---
 ## Purpose of STP
-### Redundancy in Layer 2
 The main reason that STP exists is because we want to have **redundancy** for our switches.
 
 - Redundancy means having alternate, backup paths in our networks so it still functions in the event that one path goes down, **eliminating a single point of failure**. 
@@ -36,7 +36,7 @@ The three major consequences of Loops are:
 >[!Question] Why don't loops happen on Layer 3?
 >Both IPv4 and IPv6 include a mechanism that ==limits the number of times a packet can be retransmitted== by a Layer 3 networking device. 
 >
->A router will decrement the **TTL (Time to Live)** in every IPv4 packet, and the **Hop Limit** field in every IPv6 packet. When these fields are decremented to 0, a router will drop the packet. 
+>A router will decrement the **TTL (Time to Live)** in every IPv4 packet, and the **Hop Limit** field in every IPv6 packet. When these fields are decremented to 0, a router drops the packet. 
 ### Broadcast Storm
 - Abnormally high number of broadcasts overwhelming the network within a specific amount of time.
 - caused by:

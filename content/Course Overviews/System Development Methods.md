@@ -1,6 +1,7 @@
 ---
 tags:
   - Courses
+  - SDM
 aliases:
   - SDM
 ---

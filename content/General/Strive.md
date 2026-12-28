@@ -6,28 +6,20 @@ tags:
   - general
 ---
 ## Mnemosyne
-- [x] text Raveesh at 8.30am
 - [ ] contact Keng Yew about FIS (after question writing)
-- [x] Schedule SDM Assignment Meeting
-	- Go over the summary & intro.
-	- Assign tasks and deadlines.
-	- Questions to ask lect.
-- [ ] RCCE signup
 ## Strive
-First finish the mandatory SDM assignment summary and FIS questions writing for our part. Restart the Anki streak we keep dropping next. THM Advent of Cyber easy labs are next. Then we finish SQLi Union writeups, complete Cisco Etherchannels, and start working on RedHat. If we have time, we can finish the last 4 SQLi labs and their writeups.
-
-- [x] read through SDM assignment & summarise
-- [x] SDM assignment Introduction
-- [ ] import SAAD notes
+- [ ] EtherChannel Notes
+	- [x] 6.1
+	- [ ] 6.2
+	- [ ] 6.3
+- [ ] SDM User Story Acceptance Criteria
+- [ ] SDM Method Comparison
 - [ ] FIS write question
-- [ ] SQLi Union Writeup
-	- [ ] find column
-	- [ ] retrieve other table
-	- [ ] retrieve multiple values
-- [ ] rewrite SQLi
-- [ ] Cisco EtherChannel
+- [ ] RedHat Module 1
+### temp
 - [ ] RedHat Module 1 or whatever
-- [ ] THM Advent of Cyber
+- [ ] THM Advent of Cyber 1, 2
+- [ ] create note on APA
 - [ ] Visible Error-based SQLi
 - [ ] Blind SQLi with time delays
 - [ ] Blind SQLi with time delays & info retrieval

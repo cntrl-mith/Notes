@@ -1,6 +1,11 @@
 views:
   - type: table
-    name: View
+    name: SDM
+    filters:
+      and:
+        - file.hasTag("SDM")
+  - type: table
+    name: System Design
     filters:
       and:
         - file.hasTag("System_Design")

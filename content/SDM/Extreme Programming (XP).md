@@ -6,6 +6,7 @@ tags:
   - System_Design
   - InfoSys_Methodology
   - Pothole
+  - SDM
 ---
 ## Extreme Programming (XP)
 - very flexible methodology
