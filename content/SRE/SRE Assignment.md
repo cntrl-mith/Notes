@@ -12,6 +12,7 @@ tags:
 - Avoid **repeated submissions** so the plagiarism checker doesn't trigger.
 - **Presentation slots** will be starting on Week 13 itself. It's advised to start early.
 - **Work breakdown structure** is allowed but not required.
+
 ## Task Division
 As I see it, we need to accomplish these tasks:
 1. Penang Topology
@@ -40,4 +41,34 @@ As I see it, we need to accomplish these tasks:
 1. Configure IPv6 addressing
 2. Configure DHCPv6
 3. Deploy an IoT server and IoT devices in appropriate subnets
-4. Implement Voice VLAN where appropriate *(I can do this)*
+4. Implement Voice VLAN where appropriate
+
+## Division
+- **Mithraan**
+	- Tokyo Topology
+	- Server Farm
+	- WLC VLAN
+- **Chong Li Yi**
+	- frankfurt topology
+	- static routing
+	- HSRP
+- **Siah Yu Keith**
+	- Penang Topology
+	- dynamic routing
+	- HSRP
+- **Mak Wen Han**
+	- bangkok Topology
+	- DHCPv4
+	- IPv6 addressing (extra)
+- **West**
+	- Network Security Implementation
+	- EtherChannel
+- **Eliot**
+	- Security Recommendations
+	- Voice VLAN (extra)
+
+
+We'll get our topology down first in a Cisco Packet Tracer File, then send that to him. That will require active collaboration though since we need to link up our topography in one file.
+
+We'll get this done by Sunday and give him progress update by next Monday. Optionally I can throw in some VLANs and see what he thinks, since we have no guidelines on how many VLANs we should have.
+

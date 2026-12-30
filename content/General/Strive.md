@@ -6,25 +6,19 @@ tags:
   - general
 ---
 ## Mnemosyne
-- [ ] contact Keng Yew about FIS (after question writing)
 ## Strive
-- [ ] EtherChannel Notes
-	- [x] 6.1
-	- [ ] 6.2
-	- [ ] 6.3
-- [ ] SDM User Story Acceptance Criteria
+- [x] DHCPv6
+	- [x] 8.1
+	- [x] 8.2
+	- [x] 8.3
+	- [x] 8.4
+- [x] SDM User Story Acceptance Criteria
 - [ ] SDM Method Comparison
 - [ ] FIS write question
 - [ ] RedHat Module 1
-### temp
-- [ ] RedHat Module 1 or whatever
-- [ ] THM Advent of Cyber 1, 2
+- [ ] MAC Address
+- [ ] Remake Resources into a Forum Channel
 - [ ] create note on APA
-- [ ] Visible Error-based SQLi
-- [ ] Blind SQLi with time delays
-- [ ] Blind SQLi with time delays & info retrieval
-- [ ] Blind SQLi out-of-band interaction
-- [ ] Blind SQLi out-of-band data exfiltration
 ## Dust
 - [ ] Permission Level
 - [ ] CTF Practice

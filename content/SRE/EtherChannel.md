@@ -89,11 +89,11 @@ The modes must be *compatible* (not necessarily match) on each side to form an E
 | S1        | S2                                     | Channel Establishment |
 | --------- | -------------------------------------- | --------------------- |
 | On        | On                                     | Yes                   |
-| On        | Desirable/Active<br>OR<br>Auto/Passive | No                    |
-| Desirable | Desirable/Active                       | Yes                   |
-| Desirable | Auto/Passive                           | Yes                   |
-| Auto      | Desirable/Active                       | Yes                   |
-| Auto      | Auto/Passive                           | No                    |
+| On        | Desirable<br>OR<br>Auto | No                    |
+| Desirable | Desirable                       | Yes                   |
+| Desirable | Auto                           | Yes                   |
+| Auto      | Desirable                       | Yes                   |
+| Auto      | Auto                           | No                    |
 >[!Info] Disabling EtherChannel
 >If no mode is configured or all modes are disabled using the **no** command, then EtherChannel is disabled.
 ## EtherChannel Configuration
