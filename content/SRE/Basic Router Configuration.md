@@ -82,7 +82,7 @@ So it not only displays the global & link-local unicast addresses, but includes 
 
 ![[show ipv6 interface gigabitethernet.png]]
 #### Verify Routes
-![[Pasted image 20261123232226.png]]
+![[show ip route.png]]
 
 The output of the `show ip route` and `show ipv6 route` commands reveal the three directly connected **network entries** and the three local host route interface entries, as shown in the example. 
 

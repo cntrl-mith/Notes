@@ -13,9 +13,13 @@ tags:
 	- [x] 8.3
 	- [x] 8.4
 - [x] SDM User Story Acceptance Criteria
+- [x] dhcpv6 finish question
+- [x] HSRF 
+	- [x] 9.1
+	- [x] 9.2
 - [ ] SDM Method Comparison
-- [ ] FIS write question
 - [ ] RedHat Module 1
+- [ ] FIS write question
 - [ ] MAC Address
 - [ ] Remake Resources into a Forum Channel
 - [ ] create note on APA

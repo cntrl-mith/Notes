@@ -478,7 +478,7 @@ DHCPv6 utilises a ==🟣DHCPv6 server==. It can be either stateless or stateful.
 >[!Info] DHCPv4 and DHCPv6
 >While they both provide a very similar service, the way they work are completely independent.
 
-### DHCPv6 Operation Steps
+### DHCPv6 Operation Steps (SAIR)
 ![[DHCPv6 Operation Steps.png|500]]
 
 1. **The host sends an RS message.**
@@ -511,11 +511,7 @@ DHCPv6 utilises a ==🟣DHCPv6 server==. It can be either stateless or stateful.
 
 ![[Stateless DHCPv6.png|500]]
 #### Enable Stateless DHCPv6 on an Interface
-
-| Command                        | Description                                                                                  |
-| ------------------------------ | -------------------------------------------------------------------------------------------- |
-| `ipv6 nd other-config-flag`    | Enables stateless DHCPv6 on the interface by setting the [[#RA Message Flags\|O flag]] to 1. |
-| `no ipv6 nd other-config-flag` | Reset the interface to the default SLAAC only option by setting the O flag = 0.              |
+We enable stateless DHCPv6 by changing the [[#RA Message Flags]] with the command `ipv6 nd other-config-flag`, which sets the O flag to 1 (A flag is already 1 by default).
 
 ![[Enable Stateless DHCPv6 on an Interface.png]]
 
@@ -671,6 +667,15 @@ R1#
    We use `ipv6 enable` on the interface to create an IPv6 LLA without a GUA.
 3. **Configure the client router to use DHCPv6.**
    `ipv6 address dhcp` configures R3 to solicit its IPv6 addressing info from a DHCPv6 server.
+   ``` 
+   R3(config)# ipv6 unicast-routing
+   R3(config)# interface g0/0/1
+   R3(config-if)# ipv6 enable
+   R3(config-if)# ipv6 address dhcp
+   R3(config-if)# end
+   R3# 
+   ```
+   
 4. **Verify that the client router is assigned a GUA.**
    Use `show ipv6 interface brief` on R3 to verify. 
    
@@ -680,12 +685,18 @@ R1#
    Use `show ipv6 dhcp interface` to confirm the DNS server address and domain name were correctly learnt on R3.
    
    ![[Stateful DHCPv6 Client show ipv6 dhcp interface.png|350]]
+
+
+| Command             | Description                                                                     |
+| ------------------- | ------------------------------------------------------------------------------- |
+| `ipv6 address dhcp` | Configures the router to solicit its IPv6 addressing info from a DHCPv6 server. |
+
 ### DHCPv6 Server Verification Commands
 
-| Command                  | Description                                                                                                                                                                                                               |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `show ipv6 dhcp pool`    | Verifies the name of the DHCPv6 pool and its parameters, as well as number of active clients.                                                                                                                             |
-| `show ipv6 dhcp binding` | Displays the IPv6 link-local address of the client, and the global unicast address assigned by the server.<br><br>This information is maintained by a [[#Stateful DHCPv6]] server, stateless wouldn't maintain this info. |
+| Command                  | Description                                                                                                                                                                                                                                    |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `show ipv6 dhcp pool`    | Verifies the name of the DHCPv6 pool and its parameters, as well as number of active clients.                                                                                                                                                  |
+| `show ipv6 dhcp binding` | Displays the IPv6 *link-local address (LLA)* and *global unicast address (GUA)* of the client that were assigned by the server.<br><br>This information is maintained by a [[#Stateful DHCPv6]] server, stateless wouldn't maintain this info. |
 
 In this example, the command shows the *IPv6-STATEFUL* pool currently has 2 clients, which reflects PC1 and R3 receiving their IPv6 GUAs from this server.
 

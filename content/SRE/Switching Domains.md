@@ -74,7 +74,7 @@ The black is broadcast, the blue is collision.
 ![[Switching Domains Exercise 1.png]]
 ### Exercise 2
 The black is collision, the blue is broadcast.
-![[Pasted image 20261206031955.png]]
+![[Switching Domains Exercise 2.png]]
 ### Exercise 3
 The black is broadcast, the blue is collision.
 
