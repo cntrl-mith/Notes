@@ -51,7 +51,7 @@ The virtual MAC address that receives these frames are then **physically process
 > 	- When the forwarding role must be taken over by a standby router?
 
 >[!Info] Forwarding Router Transparency
->Although earlier we said it presents an "illusion of one router", the transition from one forwarding router to another is actually **known** to the end devices.
+>HSRP is "transparent", which here refers to the whole illusion of one router thing, so ==🟣hosts have no idea== that the active router failed and the standby router took over; they just conduct business as usual.
 ### Steps for Router Failover
 ![[Steps for Router Failover.png|400]]
 
@@ -101,7 +101,7 @@ The HSRP election process is how the active and standby routers are determined. 
 *R1* has been configured with a priority of 150 while *R2* has the default 100. Preemption has been enabled on R1. Naturally, *R1* becomes the active router while *R2* becomes the standby router. 
 
 Due to a power failure affecting only *R1*, *R2* assumes the role of active. When power comes back online, our king R1 returns. *R1* has a higher priority and preemption's enabled, so it'll force a reelection, resuming its active router role while *R2* goes back to standby.
-### HSRP STates and Timers
+### HSRP States and Timers
 When HSRP is first enabled on a router or a router with an existing HSRP configuration becomes active, the router sends and receives **HSRP hello packets** to start determining which state it'll be.
 
 | HSRP States | Description                                                                                                                                                                   |
